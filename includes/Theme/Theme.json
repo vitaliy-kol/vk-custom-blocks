@@ -1,0 +1,187 @@
+{
+	"version": 2,
+	"settings": {
+		"layout": {
+			"contentSize": "1185px",
+			"wideSize": "1300px"
+		},
+		"spacing": {
+			"spacingSizes": [
+				{
+					"slug": "16",
+					"size": "16px",
+					"name": "Space 16"
+				}
+			]
+		},
+		"color": {
+			"palette": [
+				{
+					"slug": "vkcb-grey-g-50",
+					"color": "#E9E9E9",
+					"name": "Grey/G50"
+				},
+				{
+					"slug": "vkcb-grey-g-60",
+					"color": "#CDCECA",
+					"name": "Grey/G60"
+				},
+				{
+					"slug": "vkcb-grey-g-75",
+					"color": "#A4A4A4",
+					"name": "Grey/G75"
+				},
+				{
+					"slug": "vkcb-grey-g-100",
+					"color": "#7E7E7E",
+					"name": "Grey/G100"
+				},
+				{
+					"slug": "vkcb-grey-g-200",
+					"color": "#474747",
+					"name": "Grey/G200"
+				},
+				{
+					"slug": "vkcb-grey-g-300",
+					"color": "#2E2E2E",
+					"name": "Grey/G300"
+				},
+				{
+					"slug": "vkcb-grey-g-400",
+					"color": "#212121",
+					"name": "Grey/G400"
+				},
+				{
+					"slug": "vkcb-grey-g-500",
+					"color": "#141414",
+					"name": "Grey/G500"
+				},
+				{
+					"slug": "vkcb-surface-bg",
+					"color": "#F3F4F1",
+					"name": "Surface/BG"
+				},
+				{
+					"slug": "vkcb-surface-white",
+					"color": "#FFFFFF",
+					"name": "Surface/White"
+				},
+				{
+					"slug": "vkcb-surface-darker",
+					"color": "#EDEBE7",
+					"name": "Surface/Darker"
+				},
+				{
+					"slug": "vkcb-surface-dark",
+					"color": "#E5E1DA",
+					"name": "Surface/Dark"
+				},
+				{
+					"slug": "vkcb-surface-ligher",
+					"color": "#F9F9F9",
+					"name": "Surface/Ligher"
+				}
+			]
+		},
+		"typography": {
+			"fontSizes": [
+				{
+					"slug": "vkcb-heading-h-2",
+					"size": "48px",
+					"name": "Heading/H2"
+				},
+				{
+					"slug": "vkcb-heading-h-3",
+					"size": "42px",
+					"name": "Heading/H3"
+				},
+				{
+					"slug": "vkcb-heading-h-4",
+					"size": "32px",
+					"name": "Heading/H4"
+				},
+				{
+					"slug": "vkcb-base",
+					"size": "18px",
+					"name": "Base"
+				}
+			]
+		}
+	},
+	"styles": {
+		"spacing": {
+			"padding": {
+				"left": "var(--wp--preset--spacing--16)",
+				"right": "var(--wp--preset--spacing--16)"
+			}
+		},
+		"elements": {
+			"h2": {
+				"color": {
+					"text": "var(--wp--preset--color--vkcb-grey-g-400)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--manrope)",
+					"fontSize": "var(--wp--preset--font-size--vkcb-heading-h-2)",
+					"fontWeight": "700",
+					"letterSpacing": "-1px",
+					"lineHeight": "1.16"
+				},
+				"spacing": {
+					"margin": {
+						"top": "0",
+						"bottom": "50px"
+					}
+				}
+			},
+			"h3": {
+				"color": {
+					"text": "var(--wp--preset--color--vkcb-grey-g-400)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--manrope)",
+					"fontSize": "var(--wp--preset--font-size--vkcb-heading-h-3)",
+					"fontWeight": "600",
+					"letterSpacing": "-0.5px",
+					"lineHeight": "1.2"
+				},
+				"spacing": {
+					"margin": {
+						"top": "0",
+						"bottom": "24px"
+					}
+				}
+			},
+			"h4": {
+				"color": {
+					"text": "var(--wp--preset--color--vkcb-grey-g-400)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--manrope)",
+					"fontSize": "var(--wp--preset--font-size--vkcb-heading-h-4)",
+					"fontWeight": "600",
+					"letterSpacing": "-0.5px",
+					"lineHeight": "1.2"
+				},
+				"spacing": {
+					"margin": {
+						"top": "0",
+						"bottom": "24px"
+					}
+				}
+			},
+			"p": {
+				"color": {
+					"text": "var(--wp--preset--color--vkcb-grey-g-400)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--manrope)",
+					"fontSize": "var(--wp--preset--font-size--vkcb-base)",
+					"fontWeight": "400",
+					"letterSpacing": "0.25px",
+					"lineHeight": "1.5"
+				}
+			}
+		}
+	}
+}

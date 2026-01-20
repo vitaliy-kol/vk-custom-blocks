@@ -62,7 +62,9 @@ class PropertiesBlock extends Base {
 	public function __construct() {
 		parent::__construct();
 		add_action( 'wp_ajax_' . $this->name . '_sort', array( $this, 'sort_properties' ) );
+		add_action( 'wp_ajax_nopriv_' . $this->name . '_sort', array( $this, 'sort_properties' ) );
 		add_action( 'wp_ajax_' . $this->name . '_more', array( $this, 'more_properties' ) );
+		add_action( 'wp_ajax_nopriv_' . $this->name . '_more', array( $this, 'more_properties' ) );
 	}
 
 	/**
